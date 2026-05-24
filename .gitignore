@@ -20,6 +20,7 @@ results/file_list_all_resolutions.csv
 # Generated binaries and archives
 *.npz
 *.zip
+kaggle.json
 
 # Scheduler logs
 *.out

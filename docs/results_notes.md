@@ -4,10 +4,11 @@ The included outputs are intentionally small and portfolio-safe:
 
 - `results/summary/summary_by_method_resolution.csv` contains aggregated metrics by method and resolution.
 - `results/samples/` contains tiny five-image CSV samples that show the per-image output schema.
-- `results/plots/` contains example plots generated from the summarized results.
+- `results/plots/` contains example plots generated from the summarized results in the archived project package.
 
 ## Observations From the Included Summary
 
+- The archived summary covers `9,285` images per resolution.
 - Lossless compression produced exact reconstructions on the local run, with `MSE = 0` and `PSNR = inf` for every tested resolution.
 - DCT delivered the best average lossy reconstruction quality in the included summary, with average PSNR values of about `29.13 dB`, `32.15 dB`, and `32.40 dB` at `64`, `128`, and `224`.
 - Wavelet compression ran quickly and stayed competitive on compression ratio at higher resolutions, but its quality metrics remained below DCT in this run.
