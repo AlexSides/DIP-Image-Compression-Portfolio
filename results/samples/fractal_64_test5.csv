@@ -1,0 +1,6 @@
+method,resolution,image_name,original_size_bytes,compressed_size_bytes,compression_ratio,size_reduction_percent,mse,psnr,runtime_seconds
+fractal_style,64,test_Image_1.jpg,12288,5157,2.382781,58.032227,262.794678,23.934638,0.041840
+fractal_style,64,test_Image_10.jpg,12288,5488,2.239067,55.338542,711.506185,19.609017,0.018692
+fractal_style,64,test_Image_100.jpg,12288,5318,2.310643,56.722005,173.221761,25.744779,0.018378
+fractal_style,64,test_Image_1000.jpg,12288,5382,2.283166,56.201172,210.902018,24.889996,0.018300
+fractal_style,64,test_Image_1001.jpg,12288,5233,2.348175,57.413737,253.284098,24.094724,0.018535

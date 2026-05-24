@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local experiment data
+datasets/
+outputs/
+results/raw/
+results/tuning/
+results/file_list_all_resolutions.csv
+
+# Generated binaries and archives
+*.npz
+*.zip
+
+# Scheduler logs
+*.out
+*.err
+
+# OS files
+.DS_Store
+Thumbs.db

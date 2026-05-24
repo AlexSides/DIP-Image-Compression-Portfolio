@@ -1,0 +1,6 @@
+method,resolution,image_name,original_size_bytes,compressed_size_bytes,compression_ratio,size_reduction_percent,mse,psnr,runtime_seconds
+lossless,64,test_Image_1.jpg,12288,8980,1.368374,26.920573,0.000000,inf,0.002335
+lossless,64,test_Image_10.jpg,12288,10192,1.205651,17.057292,0.000000,inf,0.001421
+lossless,64,test_Image_100.jpg,12288,9013,1.363364,26.652018,0.000000,inf,0.001466
+lossless,64,test_Image_1000.jpg,12288,9092,1.351518,26.009115,0.000000,inf,0.001405
+lossless,64,test_Image_1001.jpg,12288,9087,1.352261,26.049805,0.000000,inf,0.001462

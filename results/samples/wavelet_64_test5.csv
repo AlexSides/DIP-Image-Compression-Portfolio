@@ -1,0 +1,6 @@
+method,resolution,image_name,original_size_bytes,compressed_size_bytes,compression_ratio,size_reduction_percent,mse,psnr,runtime_seconds
+wavelet,64,test_Image_1.jpg,12288,8832,1.391304,28.125000,186.694661,25.419485,0.014830
+wavelet,64,test_Image_10.jpg,12288,10731,1.145094,12.670898,315.085286,23.146522,0.004977
+wavelet,64,test_Image_100.jpg,12288,7991,1.537730,34.969076,179.682373,25.585749,0.004355
+wavelet,64,test_Image_1000.jpg,12288,8144,1.508841,33.723958,172.040527,25.774496,0.004366
+wavelet,64,test_Image_1001.jpg,12288,8588,1.430834,30.110677,192.431885,25.288033,0.004453
